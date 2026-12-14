@@ -31,7 +31,7 @@ flowchart BT
     D["<b>developerDB</b><br/>Backend Developer Intern<br/><i>Oct 2023 – Jun 2024</i>"]
     C["<b>Pivot Interiors</b><br/>IT Intern<br/><i>Nov 2024 – Jan 2025</i>"]
     B["<b>City of Cupertino</b><br/>Applications Intern<br/><i>Jan 2025 – Jun 2025</i>"]
-    A["<b>SFO</b><br/>Software Engineer Intern <br/>(Enterprise Services Bus)<br/><i>Jul 2025 – Mar 2026</i>"]
+    A["<b>SFO</b><br/>Software Engineer Intern<br/><i>Jul 2025 – Present</i>"]
 
     F --> E --> D --> C --> B --> A
 
